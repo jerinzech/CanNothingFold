@@ -70,7 +70,19 @@ for nb in notebooks/0*.ipynb; do
 done
 
 python src/kpi.py                     # prints the final business case
+python src/plot_figures.py            # re-renders all figures/*.png with Plotly+Kaleido
 ```
+
+`src/plot_figures.py` draws all 19 report charts with Plotly and exports them as
+PNGs via Kaleido (bundled Chromium, works offline) — the 13 notebook figures
+(original filenames) plus the 6 extra charts from `report1.pdf` (`figNN_*`, named
+after their PDF figure number: 01 market context, 02 Nothing price premium,
+04 price distribution, 11 pain points, 15 RL sensitivity, 19 cashflow
+sensitivity). It reads `results/*.csv`; the
+few series the notebooks plot but never persist (permutation importance, k-means
+table, segment rows, RL learning curves, NN training history) are recomputed once
+with the same seed (42) and cached in `results/figure_data/`. `src/kpi.py` calls the
+same Plotly renderer for `figures/kpi_cashflow.png`, so there is one visual style.
 
 Notes:
 - Notebook 01 rebuilds everything in `data/processed/` and the verification
@@ -98,8 +110,9 @@ faster and checksum-verified.
 After the full chain:
 
 - 9 files in `data/processed/*_clean.csv`
-- 19 CSVs in `results/` (verification gate, model outputs, KPI summary/cashflow)
-- 13 PNGs in `figures/` (300 dpi)
+- 19 CSVs in `results/` (verification gate, model outputs, KPI summary/cashflow),
+  plus 5 seeded figure caches in `results/figure_data/`
+- 19 PNGs in `figures/` (>= 300 dpi equivalent, rendered by `src/plot_figures.py`)
 - `python src/kpi.py` prints the business case ending in:
   `recommendation: GO (5/5 checks)` — see `report.md` for the full story.
 

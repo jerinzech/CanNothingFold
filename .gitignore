@@ -11,3 +11,15 @@ data/processed/*
 
 # original-download archive: 1GB, duplicates data/raw, not used by any code
 data/all-data/
+
+submission/
+
+archieve/
+
+# GitHub rejects files over 100 MB; the packaged project zip is shared via Drive
+/Can Nothing Fold.zip
+
+# Word owner/lock files
+~$*
+
+

@@ -29,7 +29,6 @@ from __future__ import annotations
 
 from pathlib import Path
 
-import matplotlib.pyplot as plt
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -190,27 +189,9 @@ def main() -> None:
     summary.to_csv(RESULTS / "kpi_summary.csv", index=False)
 
     # --- one-figure KPI chart: cumulative cashflow with break-even line -------
-    fig, ax = plt.subplots(figsize=(9, 5))
-    x = cashflow.launch_quarter
-    ax.plot(x, cashflow.cumulative_musd, marker="o", color="#2b6cb0",
-            label="cumulative contribution (learned RL policy)")
-    ax.plot(x, cashflow[f"net_cashflow_cost_{LAUNCH_COST_M_USD:.0f}m"], marker="s",
-            color="#2f855a", ls="--",
-            label=f"net of assumed launch cost (${LAUNCH_COST_M_USD:.0f}M)")
-    ax.axhline(0, color="black", lw=1)
-    ax.axhline(LAUNCH_COST_M_USD, color="grey", ls=":", lw=1,
-               label="assumed launch cost (break-even for contribution)")
-    be = str(summary.loc[summary.kpi == "break_even_quarter_base", "value"].iloc[0])
-    if be != "beyond 8 quarters":
-        ax.annotate(f"break-even\n{be}", xy=(be, 0), xytext=(be, LAUNCH_COST_M_USD * 0.4),
-                    fontsize=8, ha="center",
-                    arrowprops=dict(arrowstyle="->", lw=0.8))
-    ax.set_ylabel("M USD")
-    ax.set_title("Nothing foldable 2027 launch — 8-quarter cashflow (simulated demand)")
-    ax.legend(fontsize=8)
-    fig.tight_layout()
-    fig.savefig(FIGURES / "kpi_cashflow.png", dpi=300)
-    plt.close(fig)
+    # rendered with Plotly/Kaleido like every other figure (src/plot_figures.py)
+    from plot_figures import plot_kpi_cashflow
+    plot_kpi_cashflow(cashflow, summary, FIGURES / "kpi_cashflow.png")
 
     # --- console business case -------------------------------------------------
     print("=" * 72)

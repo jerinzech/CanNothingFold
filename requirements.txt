@@ -1,15 +1,24 @@
-# Pins every import used across notebooks and src/kpi.py.
+# Pins every import used across notebooks, src/kpi.py and src/plot_figures.py.
 # Verified against the project .venv (Python 3.9) on 2026-10-29.
 # Unused-in-final-code packages (seaborn, gymnasium, nltk, gensim) were removed:
 # the RL environment is hand-rolled, LDA uses sklearn, and stopwords are built in.
+# plotly + kaleido render all figures/ PNGs (src/plot_figures.py); kaleido 0.2.1
+# bundles its own Chromium, so static export works offline.
 
 pandas==2.3.3
 numpy==2.0.2
 scikit-learn==1.6.1
 matplotlib==3.9.4
+plotly==5.24.1
+kaleido==0.2.1
 tensorflow==2.20.0
 torch==2.8.0
 vaderSentiment==3.3.2
 wordcloud==1.9.6
 jupyter==1.1.1
 nbformat==5.10.4
+
+# Report builder (report-new.md -> report-new.pdf); not used by the notebooks.
+markdown==3.7
+pymupdf==1.26.5
+# docx export uses system pandoc: brew install pandoc

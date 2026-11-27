@@ -1,0 +1,14 @@
+scenario,parameter_altered,base_value,altered_value,result_8q_net_musd,net_margin_pct,contribution_musd,delta_net_vs_base_musd
+S0 base case (kpi.py),— none —,"learned policy $1,299/$1,199; share 1%; market 20.6M; k=1.0; cost $150M",—,1.89,0.58,151.89,0.0
+S1 fixed $1299,launch price (fixed all 8Q),"$1,299 (RL ladder top)",$1299,-0.83,-0.26,149.17,-2.72
+S1 fixed $1349,launch price (fixed all 8Q),"$1,299 (RL ladder top)",$1349,-0.5,-0.16,149.5,-2.39
+S1 fixed $1499,launch price (fixed all 8Q),"$1,299 (RL ladder top)",$1499,-6.81,-2.58,143.19,-8.7
+"S2 duo $1,349+$1,499",product lineup + share split,"single variant, 100% of 1% share","two variants, 1% share split 50/50",-3.65,-1.29,146.35,-5.54
+"S2b duo, appeal-weighted split",share split weights,50/50,56/44 (proportional to standalone demand),-3.27,-1.15,146.73,-5.16
+"S2c best duo $1,299+$1,349",variant prices,"$1,349+$1,499","$1,299+$1,349, 50/50",-0.67,-0.22,149.33,-2.56
+S2 crossover,segment share needed for duo to beat base,1.0%,1.04% of segment,,,,
+S3 Apple-entry upside +10.7%,foldable market size (2027 segment),"20.6M units/yr (2025, IDC/Omdia)",22.8M units/yr (+10.7%),18.14,5.0,168.14,16.25
+S4 Apple-entry upside +25%,foldable market size (2027 segment),"20.6M units/yr (2025, IDC/Omdia)",25.8M units/yr (+25.0%),39.86,9.72,189.86,37.97
+S5 combined: duo + share 1.2% + market +25%,share AND market AND lineup,"share 1.0%, market 20.6M, single variant","share 1.2%, market 25.8M, duo 1349+1499",69.52,16.35,219.52,67.63
+"S6 fixed $1,349 at elasticity k=0.5",price elasticity k,1.0,0.5,17.81,5.23,167.81,15.92
+"S6 fixed $1,349 at elasticity k=2.0",price elasticity k,1.0,2.0,-37.12,-16.2,112.88,-39.01

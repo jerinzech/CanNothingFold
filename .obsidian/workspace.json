@@ -1,0 +1,225 @@
+{
+  "main": {
+    "id": "c5ed1214f69fe346",
+    "type": "split",
+    "children": [
+      {
+        "id": "14362b5f94a5cd2e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d51079a07899aea1",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cf5d6f1889fbb770",
+    "type": "split",
+    "children": [
+      {
+        "id": "9a51bb960fd11fc4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "76bcd7de221f72d2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6551271539b251f9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ff2306676ae48e1f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "9079da8f668e95d9",
+    "type": "split",
+    "children": [
+      {
+        "id": "d8f9844d7830c4e9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8737803dfd70e0b3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "1730d5bd74076b49",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "0545186ec6bcc435",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ce46d450aca9924f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "29b53aedd75d98f2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d51079a07899aea1",
+  "lastOpenFiles": [
+    "report-new.md",
+    "report-simple.md",
+    "report-simple.pdf",
+    "report-new.pdf",
+    "archieve/report-simple.pdf",
+    "archieve/report-new.pdf",
+    "archieve/report-new.docx",
+    "archieve/reporttest.docx",
+    "archieve/reporttest-review.docx",
+    "archieve/report-final.md",
+    "archieve/report-final.pdf",
+    "archieve",
+    "untitled folder",
+    "submission/output/figures/kpi_cashflow.png",
+    "submission/output/figures/fig22_market_growth.png",
+    "submission/output/figures/fig23_share_market_heatmap.png",
+    "submission/output/figures/fig21_duo_scenarios.png",
+    "submission/output/figures/fig20_price_scenarios.png",
+    "submission/output/figures/fig19_cashflow_sensitivity.png",
+    "submission/output/figures/fig15_rl_sensitivity.png",
+    "submission/output/figures/fig11_pain_points.png",
+    "submission/output/figures/fig04_price_distribution.png",
+    "submission/output/figures/fig02_price_premium.png",
+    "submission/data/enrichment/README.md",
+    "submission/data/datasets.md",
+    "submission/enrichment/README.md",
+    "submission/datasets.md",
+    "submission/build_plan.md",
+    "submission/README.md",
+    "submission/HANDOFF.md",
+    "report-final.md",
+    "data/datasets.md",
+    "_report-new-docx-src.md",
+    "_report-simple-docx-src.md",
+    "report.md",
+    "HANDOFF.md",
+    "README.md"
+  ]
+}
